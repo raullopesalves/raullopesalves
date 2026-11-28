@@ -53,13 +53,13 @@
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark-9b812ac81ba0.svg">
-  <img src="./assets/contributions-light-b5fd729e76f3.svg" alt="3D calendar of public GitHub contributions over the past year" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark-1caa125e884f.svg">
+  <img src="./assets/contributions-light-c3fd2b4b02eb.svg" alt="3D calendar of public GitHub contributions over the past year" width="100%">
 </picture>
 
 <!-- pixel-experiment -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/experiment-74fa7036f19e.svg">
-  <img src="./assets/experiment-74fa7036f19e.svg" alt="A daily message in Standard Galactic Alphabet." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/experiment-4a5084468068.svg">
+  <img src="./assets/experiment-4a5084468068.svg" alt="A daily message in Standard Galactic Alphabet." width="100%">
 </picture>
 <!-- /pixel-experiment -->
