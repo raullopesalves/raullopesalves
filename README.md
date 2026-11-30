@@ -26,6 +26,12 @@
   <strong><a href="https://github.com/raullopesalves/geodata-dashboard-ui">Geodata Dashboard</a></strong> · <a href="https://raullopesalves.github.io/geodata-dashboard-ui/">Live demo</a> · <a href="https://github.com/raullopesalves/geodata-dashboard-ui#how-it-works">readme</a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://codex-reviewer.codex-reviewer.workers.dev/"><img src="./assets/gallery-codex-reviewer.png" width="400" alt="Codex Reviewer showing a sample review verdict, findings, and repository rules"></a><br>
+  <strong><a href="https://github.com/raullopesalves/cf-codex-reviewer">Codex Reviewer</a></strong> · <a href="https://codex-reviewer.codex-reviewer.workers.dev/">Live demo</a>
+</td>
+</tr>
 </table>
 
 <picture>
