@@ -59,8 +59,8 @@
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark-526b497c46af.svg">
-  <img src="./assets/contributions-light-983218bd1683.svg" alt="3D calendar of public GitHub contributions over the past year" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark-507df5043f65.svg">
+  <img src="./assets/contributions-light-fb2a00e6fcf6.svg" alt="3D calendar of public GitHub contributions over the past year" width="100%">
 </picture>
 
 <!-- pixel-experiment -->
