@@ -35,8 +35,8 @@
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-cac6934b539c.svg">
-  <img src="./assets/languages-cac6934b539c.svg" alt="Languages used across public and private repositories" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-6fcbbe078c8e.svg">
+  <img src="./assets/languages-6fcbbe078c8e.svg" alt="Languages used across public and private repositories" width="100%">
 </picture>
 
 ### I've worked in these
@@ -59,13 +59,13 @@
 </table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark-08dfb54b251e.svg">
-  <img src="./assets/contributions-light-117b0261f173.svg" alt="3D calendar of public GitHub contributions over the past year" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark-4c09c95e7298.svg">
+  <img src="./assets/contributions-light-784253a1eb04.svg" alt="3D calendar of public GitHub contributions over the past year" width="100%">
 </picture>
 
 <!-- pixel-experiment -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/experiment-2044307c7ce9.svg">
-  <img src="./assets/experiment-2044307c7ce9.svg" alt="A daily message in Standard Galactic Alphabet." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/experiment-63252f25ee86.svg">
+  <img src="./assets/experiment-63252f25ee86.svg" alt="A daily message in Standard Galactic Alphabet." width="100%">
 </picture>
 <!-- /pixel-experiment -->
